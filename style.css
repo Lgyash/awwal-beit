@@ -10,7 +10,9 @@ body{
   margin:0; background:var(--paper); color:var(--ink);
   font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
   font-size:17px; line-height:1.9;
+  min-height:100vh; display:flex; flex-direction:column;
 }
+body > main{flex:1 0 auto}
 img{max-width:100%; display:block}
 a{color:var(--brand); text-decoration:none}
 h1,h2,h3,.brand b{font-family:"Alexandria","IBM Plex Sans Arabic",Tahoma,sans-serif}
