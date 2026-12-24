@@ -116,7 +116,7 @@ footer small{display:block; margin-top:16px; color:rgba(255,255,255,.45); font-s
   .hero{min-height:min(74vh,560px)}
   .hero img{object-position:52% 40%}
   .hero-in{padding:44px 18px 34px}
-  .kicker{margin-bottom:24px; font-size:12.5px; padding:6px 13px}
+  .kicker{margin-bottom:32px; font-size:12.5px; padding:6px 13px}
   .hero::after{background:linear-gradient(180deg, rgba(10,26,21,.55) 0%, rgba(10,26,21,.88) 60%, rgba(10,26,21,.95) 100%)}
   .cards{grid-template-columns:1fr; gap:16px}
   .listing{padding-bottom:34px}
