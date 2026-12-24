@@ -133,3 +133,11 @@ footer small{display:block; margin-top:16px; color:rgba(255,255,255,.45); font-s
   td:first-child{font-weight:600; font-size:17px; padding-bottom:6px}
   td[data-label]::before{content:attr(data-label) ": "; color:var(--ink2); font-size:13px}
 }
+
+/* مواضع لينك الأفلييت: مخفية وهي فاضية، وبتظهر أول ما يتحط جواها <a class="aff"> */
+.aff-slot{display:none}
+.aff-slot:has(a){display:block; margin:28px 0 8px}
+.aff{display:inline-flex; align-items:center; gap:10px; background:var(--brand); color:#fff; font-weight:700; font-size:16px; padding:13px 22px; border-radius:12px; text-decoration:none; box-shadow:0 6px 18px rgba(15,76,58,.18)}
+.aff:hover{background:var(--brand2); color:#fff}
+.aff::after{content:"←"; font-size:18px}
+@media(max-width:720px){ .aff{display:flex; justify-content:center; width:100%} }
