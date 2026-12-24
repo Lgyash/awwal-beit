@@ -136,3 +136,7 @@ footer small{display:block; margin-top:16px; color:rgba(255,255,255,.45); font-s
 .aff:hover{background:var(--brand2); color:#fff}
 .aff::after{content:"←"; font-size:18px}
 @media(max-width:720px){ .aff{display:flex; justify-content:center; width:100%} }
+
+.paidnote{font-size:14px;line-height:1.7;background:#FCF8F1;border-right:4px solid var(--brand);padding:10px 14px;border-radius:8px;margin:14px 0 22px;color:#3d4a45}
+footer .afffoot{color:rgba(255,255,255,.6); font-size:13px}
+footer .afffoot a{color:#fff; text-decoration:underline; text-underline-offset:3px}
