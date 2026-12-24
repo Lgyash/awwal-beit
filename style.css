@@ -42,14 +42,8 @@ nav.top a:hover{color:var(--brand); border-bottom-color:var(--brand)}
 .credit{position:absolute; bottom:8px; left:14px; z-index:2; font-size:11px; color:rgba(255,255,255,.6)}
 .credit a{color:rgba(255,255,255,.75); border-bottom:1px dotted rgba(255,255,255,.5)}
 
-/* trust strip */
-.strip{background:var(--brand); color:#fff}
-.strip .wrap{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; padding:18px 20px}
-.strip div{font-size:14px; color:rgba(255,255,255,.92); display:flex; gap:8px; align-items:center}
-.strip b{color:#fff}
-
 /* listing */
-.listing{padding:14px 0 50px}
+.listing{padding:40px 0 50px}
 .grouphead{display:flex; align-items:center; gap:12px; font-size:21px; margin:44px 0 18px}
 .grouphead::after{content:""; flex:1; height:1px; background:var(--line)}
 .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:22px}
@@ -105,7 +99,6 @@ footer .fbrand b{font-size:18px}
 footer small{display:block; margin-top:16px; color:rgba(255,255,255,.45); font-size:12px}
 
 @media(max-width:820px){
-  .strip .wrap{grid-template-columns:1fr; gap:6px}
 }
 @media(max-width:720px){
   body{font-size:16px}
