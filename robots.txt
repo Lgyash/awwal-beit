@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lgyash.github.io/awwal-beit/sitemap.xml
