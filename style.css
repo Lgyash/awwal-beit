@@ -141,3 +141,5 @@ footer small.assoc{margin-top:10px; color:rgba(255,255,255,.88); font-size:13px}
 .readmore{font-size:15px;color:var(--ink2);margin:26px 0 6px;padding-top:18px;border-top:1px solid var(--line)}
 .readmore a{color:var(--brand);text-decoration:underline;text-underline-offset:3px}
 .paidnote{font-size:14px;line-height:1.7;background:#FCF8F1;border-right:4px solid var(--brand);padding:10px 14px;border-radius:8px;margin:14px 0 22px;color:#3d4a45}
+.altbuy{font-size:14px;color:var(--ink2);margin:10px 0 0}
+.altbuy a{color:var(--brand);text-decoration:underline;text-underline-offset:3px}
